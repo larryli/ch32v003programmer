@@ -1,2 +1,5 @@
-.vscode
-build
+.vscode/
+build/
+dependencies.lock
+sdkconfig
+sdkconfig.old
